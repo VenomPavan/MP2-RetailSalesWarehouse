@@ -1,0 +1,633 @@
+City,State,Country/Region,Postal Code,Region
+Henderson,Kentucky,United States,42420.0,South
+Los Angeles,California,United States,90036.0,West
+Fort Lauderdale,Florida,United States,33311.0,South
+Los Angeles,California,United States,90032.0,West
+Concord,North Carolina,United States,28027.0,South
+Seattle,Washington,United States,98103.0,West
+Fort Worth,Texas,United States,76106.0,Central
+Madison,Wisconsin,United States,53711.0,Central
+West Jordan,Utah,United States,84084.0,West
+San Francisco,California,United States,94109.0,West
+Fremont,Nebraska,United States,68025.0,Central
+Philadelphia,Pennsylvania,United States,19140.0,East
+Orem,Utah,United States,84057.0,West
+Los Angeles,California,United States,90049.0,West
+Houston,Texas,United States,77095.0,Central
+Richardson,Texas,United States,75080.0,Central
+Houston,Texas,United States,77041.0,Central
+Naperville,Illinois,United States,60540.0,Central
+Melbourne,Florida,United States,32935.0,South
+Eagan,Minnesota,United States,55122.0,Central
+Westland,Michigan,United States,48185.0,Central
+Dover,Delaware,United States,19901.0,East
+New Albany,Indiana,United States,47150.0,Central
+New York City,New York,United States,10024.0,East
+Troy,New York,United States,12180.0,East
+Los Angeles,California,United States,90004.0,West
+Chicago,Illinois,United States,60610.0,Central
+Gilbert,Arizona,United States,85234.0,West
+Springfield,Virginia,United States,22153.0,South
+New York City,New York,United States,10009.0,East
+Jackson,Michigan,United States,49201.0,Central
+Memphis,Tennessee,United States,38109.0,South
+Houston,Texas,United States,77070.0,Central
+Decatur,Alabama,United States,35601.0,South
+San Francisco,California,United States,94122.0,West
+Durham,North Carolina,United States,27707.0,South
+Chicago,Illinois,United States,60623.0,Central
+Columbia,South Carolina,United States,29203.0,South
+Rochester,Minnesota,United States,55901.0,Central
+Minneapolis,Minnesota,United States,55407.0,Central
+Portland,Oregon,United States,97206.0,West
+Saint Paul,Minnesota,United States,55106.0,Central
+Aurora,Colorado,United States,80013.0,West
+Charlotte,North Carolina,United States,28205.0,South
+Orland Park,Illinois,United States,60462.0,Central
+New York City,New York,United States,10035.0,East
+Urbandale,Iowa,United States,50322.0,Central
+Columbus,Ohio,United States,43229.0,East
+Bristol,Tennessee,United States,37620.0,South
+Wilmington,Delaware,United States,19805.0,East
+Bloomington,Illinois,United States,61701.0,Central
+Phoenix,Arizona,United States,85023.0,West
+Roseville,California,United States,95661.0,West
+Independence,Missouri,United States,64055.0,Central
+Pasadena,California,United States,91104.0,West
+Newark,Ohio,United States,43055.0,East
+Franklin,Wisconsin,United States,53132.0,Central
+Scottsdale,Arizona,United States,85254.0,West
+San Jose,California,United States,95123.0,West
+Seattle,Washington,United States,98105.0,West
+Seattle,Washington,United States,98115.0,West
+Edmond,Oklahoma,United States,73034.0,Central
+Los Angeles,California,United States,90045.0,West
+Philadelphia,Pennsylvania,United States,19134.0,East
+Carlsbad,New Mexico,United States,88220.0,West
+San Antonio,Texas,United States,78207.0,Central
+Houston,Texas,United States,77036.0,Central
+Decatur,Illinois,United States,62521.0,Central
+Monroe,Louisiana,United States,71203.0,South
+Fairfield,Connecticut,United States,6824.0,East
+Grand Prairie,Texas,United States,75051.0,Central
+Redlands,California,United States,92374.0,West
+Hamilton,Ohio,United States,45011.0,East
+Westfield,New Jersey,United States,7090.0,East
+Philadelphia,Pennsylvania,United States,19120.0,East
+Akron,Ohio,United States,44312.0,East
+Denver,Colorado,United States,80219.0,West
+Dallas,Texas,United States,75220.0,Central
+Franklin,Tennessee,United States,37064.0,South
+Whittier,California,United States,90604.0,West
+Saginaw,Michigan,United States,48601.0,Central
+Medina,Ohio,United States,44256.0,East
+Dublin,Ohio,United States,43017.0,East
+Detroit,Michigan,United States,48227.0,Central
+Columbia,Tennessee,United States,38401.0,South
+Tampa,Florida,United States,33614.0,South
+Santa Clara,California,United States,95051.0,West
+Lakeville,Minnesota,United States,55044.0,Central
+San Diego,California,United States,92037.0,West
+Pasadena,Texas,United States,77506.0,Central
+Brentwood,California,United States,94513.0,West
+Chapel Hill,North Carolina,United States,27514.0,South
+Morristown,New Jersey,United States,7960.0,East
+Cincinnati,Ohio,United States,45231.0,East
+San Francisco,California,United States,94110.0,West
+Inglewood,California,United States,90301.0,West
+Tamarac,Florida,United States,33319.0,South
+Colorado Springs,Colorado,United States,80906.0,West
+Belleville,New Jersey,United States,7109.0,East
+Taylor,Michigan,United States,48180.0,Central
+Lakewood,New Jersey,United States,8701.0,East
+Arlington,Virginia,United States,22204.0,South
+Arvada,Colorado,United States,80004.0,West
+Hackensack,New Jersey,United States,7601.0,East
+Saint Petersburg,Florida,United States,33710.0,South
+Philadelphia,Pennsylvania,United States,19143.0,East
+Long Beach,California,United States,90805.0,West
+Hesperia,California,United States,92345.0,West
+Murfreesboro,Tennessee,United States,37130.0,South
+Layton,Utah,United States,84041.0,West
+Austin,Texas,United States,78745.0,Central
+Lowell,Massachusetts,United States,1852.0,East
+Columbus,Georgia,United States,31907.0,South
+Manchester,Connecticut,United States,6040.0,East
+Harlingen,Texas,United States,78550.0,Central
+Tucson,Arizona,United States,85705.0,West
+Quincy,Illinois,United States,62301.0,Central
+Franklin,Massachusetts,United States,2038.0,East
+Pembroke Pines,Florida,United States,33024.0,South
+Des Moines,Washington,United States,98198.0,West
+Peoria,Illinois,United States,61604.0,Central
+Las Vegas,Nevada,United States,89115.0,West
+Warwick,Rhode Island,United States,2886.0,East
+Miami,Florida,United States,33180.0,South
+Wilmington,North Carolina,United States,28403.0,South
+Huntington Beach,California,United States,92646.0,West
+Richmond,Kentucky,United States,40475.0,South
+Louisville,Colorado,United States,80027.0,West
+Lawrence,Massachusetts,United States,1841.0,East
+Jackson,Mississippi,United States,39212.0,South
+Canton,Michigan,United States,48187.0,Central
+New Rochelle,New York,United States,10801.0,East
+Gastonia,North Carolina,United States,28052.0,South
+Jacksonville,Florida,United States,32216.0,South
+Columbus,Indiana,United States,47201.0,Central
+Auburn,New York,United States,13021.0,East
+Norman,Oklahoma,United States,73071.0,Central
+Concord,California,United States,94521.0,West
+Park Ridge,Illinois,United States,60068.0,Central
+Amarillo,Texas,United States,79109.0,Central
+Lindenhurst,New York,United States,11757.0,East
+Los Angeles,California,United States,90008.0,West
+San Diego,California,United States,92024.0,West
+Huntsville,Texas,United States,77340.0,Central
+Rochester,New York,United States,14609.0,East
+Fayetteville,Arkansas,United States,72701.0,South
+Costa Mesa,California,United States,92627.0,West
+Parker,Colorado,United States,80134.0,West
+Atlanta,Georgia,United States,30318.0,South
+Gladstone,Missouri,United States,64118.0,Central
+Great Falls,Montana,United States,59405.0,West
+Detroit,Michigan,United States,48234.0,Central
+Lakeland,Florida,United States,33801.0,South
+Montgomery,Alabama,United States,36116.0,South
+Mesa,Arizona,United States,85204.0,West
+Chicago,Illinois,United States,60653.0,Central
+Green Bay,Wisconsin,United States,54302.0,Central
+Springfield,Ohio,United States,45503.0,East
+Anaheim,California,United States,92804.0,West
+Marysville,Washington,United States,98270.0,West
+Salem,Oregon,United States,97301.0,West
+Laredo,Texas,United States,78041.0,Central
+Dallas,Texas,United States,75217.0,Central
+Grove City,Ohio,United States,43123.0,East
+New York City,New York,United States,10011.0,East
+Dearborn,Michigan,United States,48126.0,Central
+Warner Robins,Georgia,United States,31088.0,South
+Vallejo,California,United States,94591.0,West
+Mission Viejo,California,United States,92691.0,West
+Rochester Hills,Michigan,United States,48307.0,Central
+Plainfield,New Jersey,United States,7060.0,East
+Sierra Vista,Arizona,United States,85635.0,West
+Vancouver,Washington,United States,98661.0,West
+Aurora,Illinois,United States,60505.0,Central
+Arlington,Texas,United States,76017.0,Central
+Louisville,Kentucky,United States,40214.0,South
+Dallas,Texas,United States,75081.0,Central
+Cleveland,Ohio,United States,44105.0,East
+Tyler,Texas,United States,75701.0,Central
+Burlington,North Carolina,United States,27217.0,South
+Waynesboro,Virginia,United States,22980.0,South
+Chester,Pennsylvania,United States,19013.0,East
+Cary,North Carolina,United States,27511.0,South
+Palm Coast,Florida,United States,32137.0,South
+Mount Vernon,New York,United States,10550.0,East
+Detroit,Michigan,United States,48205.0,Central
+Hialeah,Florida,United States,33012.0,South
+Oceanside,New York,United States,11572.0,East
+San Diego,California,United States,92105.0,West
+Evanston,Illinois,United States,60201.0,Central
+Trenton,Michigan,United States,48183.0,Central
+Cottage Grove,Minnesota,United States,55016.0,Central
+Bossier City,Louisiana,United States,71111.0,South
+Des Moines,Iowa,United States,50315.0,Central
+Lancaster,California,United States,93534.0,West
+Richmond,Virginia,United States,23223.0,South
+Asheville,North Carolina,United States,28806.0,South
+Lake Elsinore,California,United States,92530.0,West
+Omaha,Nebraska,United States,68104.0,Central
+Edmonds,Washington,United States,98026.0,West
+Santa Ana,California,United States,92704.0,West
+Milwaukee,Wisconsin,United States,53209.0,Central
+Florence,Kentucky,United States,41042.0,South
+Lorain,Ohio,United States,44052.0,East
+Linden,New Jersey,United States,7036.0,East
+Salinas,California,United States,93905.0,West
+New Brunswick,New Jersey,United States,8901.0,East
+Lancaster,Pennsylvania,United States,17602.0,East
+Concord,New Hampshire,United States,3301.0,East
+Columbia,Maryland,United States,21044.0,East
+Garland,Texas,United States,75043.0,Central
+Norwich,Connecticut,United States,6360.0,East
+Alexandria,Virginia,United States,22304.0,South
+Toledo,Ohio,United States,43615.0,East
+Farmington,New Mexico,United States,87401.0,West
+Riverside,California,United States,92503.0,West
+Torrance,California,United States,90503.0,West
+Round Rock,Texas,United States,78664.0,Central
+Oceanside,California,United States,92054.0,West
+Boca Raton,Florida,United States,33433.0,South
+Virginia Beach,Virginia,United States,23464.0,South
+Murrieta,California,United States,92563.0,West
+Jacksonville,North Carolina,United States,28540.0,South
+Burlington,Iowa,United States,52601.0,Central
+Olympia,Washington,United States,98502.0,West
+Washington,District of Columbia,United States,20016.0,East
+Jefferson City,Missouri,United States,65109.0,Central
+Saint Peters,Missouri,United States,63376.0,Central
+Rockford,Illinois,United States,61107.0,Central
+Miami,Florida,United States,33142.0,South
+Brownsville,Texas,United States,78521.0,Central
+Yonkers,New York,United States,10701.0,East
+Oakland,California,United States,94601.0,West
+Monroe,North Carolina,United States,28110.0,South
+Clinton,Maryland,United States,20735.0,East
+Encinitas,California,United States,92024.0,West
+Roswell,Georgia,United States,30076.0,South
+Jonesboro,Arkansas,United States,72401.0,South
+Richmond,Indiana,United States,47374.0,Central
+Antioch,California,United States,94509.0,West
+Homestead,Florida,United States,33030.0,South
+La Porte,Indiana,United States,46350.0,Central
+Lansing,Michigan,United States,48911.0,Central
+Cuyahoga Falls,Ohio,United States,44221.0,East
+Reno,Nevada,United States,89502.0,West
+Harrisonburg,Virginia,United States,22801.0,South
+Escondido,California,United States,92025.0,West
+Royal Oak,Michigan,United States,48073.0,Central
+Rockville,Maryland,United States,20852.0,East
+Coral Springs,Florida,United States,33065.0,South
+Buffalo,New York,United States,14215.0,East
+Boynton Beach,Florida,United States,33437.0,South
+Gulfport,Mississippi,United States,39503.0,South
+Fresno,California,United States,93727.0,West
+Greenville,North Carolina,United States,27834.0,South
+Long Beach,New York,United States,11561.0,East
+Florence,Alabama,United States,35630.0,South
+Macon,Georgia,United States,31204.0,South
+Cedar Rapids,Iowa,United States,52402.0,Central
+Providence,Rhode Island,United States,2908.0,East
+Pueblo,Colorado,United States,81001.0,West
+Fairfield,California,United States,94533.0,West
+Deltona,Florida,United States,32725.0,South
+Murray,Kentucky,United States,42071.0,South
+Middletown,Connecticut,United States,6457.0,East
+Freeport,New York,United States,11520.0,East
+Pico Rivera,California,United States,90660.0,West
+Provo,Utah,United States,84604.0,West
+Pleasant Grove,Utah,United States,84062.0,West
+Smyrna,Georgia,United States,30080.0,South
+Salem,Virginia,United States,24153.0,South
+Parma,Ohio,United States,44134.0,East
+Mobile,Alabama,United States,36608.0,South
+New Bedford,Massachusetts,United States,2740.0,East
+Irving,Texas,United States,75061.0,Central
+Vineland,New Jersey,United States,8360.0,East
+Glendale,Arizona,United States,85301.0,West
+Niagara Falls,New York,United States,14304.0,East
+Thomasville,North Carolina,United States,27360.0,South
+Westminster,California,United States,92683.0,West
+Jackson,Tennessee,United States,38301.0,South
+Coppell,Texas,United States,75019.0,Central
+Pomona,California,United States,91767.0,West
+North Las Vegas,Nevada,United States,89031.0,West
+Allentown,Pennsylvania,United States,18103.0,East
+Newark,Delaware,United States,19711.0,East
+Tempe,Arizona,United States,85281.0,West
+Laguna Niguel,California,United States,92677.0,West
+Bridgeton,New Jersey,United States,8302.0,East
+Everett,Massachusetts,United States,2149.0,East
+Watertown,New York,United States,13601.0,East
+Appleton,Wisconsin,United States,54915.0,Central
+Bellevue,Washington,United States,98006.0,West
+Allen,Texas,United States,75002.0,Central
+El Paso,Texas,United States,79907.0,Central
+Grapevine,Texas,United States,76051.0,Central
+Carrollton,Texas,United States,75007.0,Central
+Smyrna,Tennessee,United States,37167.0,South
+Kent,Washington,United States,98031.0,West
+Lafayette,Louisiana,United States,70506.0,South
+Tigard,Oregon,United States,97224.0,West
+Skokie,Illinois,United States,60076.0,Central
+Plano,Texas,United States,75023.0,Central
+Suffolk,Virginia,United States,23434.0,South
+Indianapolis,Indiana,United States,46203.0,Central
+Bayonne,New Jersey,United States,7002.0,East
+Fayetteville,North Carolina,United States,28314.0,South
+Greensboro,North Carolina,United States,27405.0,South
+Baltimore,Maryland,United States,21215.0,East
+Kenosha,Wisconsin,United States,53142.0,Central
+Olathe,Kansas,United States,66062.0,Central
+Auburn,Washington,United States,98002.0,West
+Tulsa,Oklahoma,United States,74133.0,Central
+Redmond,Oregon,United States,97756.0,West
+Raleigh,North Carolina,United States,27604.0,South
+Muskogee,Oklahoma,United States,74403.0,Central
+Meriden,Connecticut,United States,6450.0,East
+Bowling Green,Kentucky,United States,42104.0,South
+South Bend,Indiana,United States,46614.0,Central
+Bristol,Connecticut,United States,6010.0,East
+Henderson,Nevada,United States,89015.0,West
+Spokane,Washington,United States,99207.0,West
+Keller,Texas,United States,76248.0,Central
+Fairfield,Ohio,United States,45014.0,East
+Port Orange,Florida,United States,32127.0,South
+Medford,Oregon,United States,97504.0,West
+Charlottesville,Virginia,United States,22901.0,South
+Missoula,Montana,United States,59801.0,West
+Miami,Florida,United States,33178.0,South
+Florence,South Carolina,United States,29501.0,South
+Springfield,Oregon,United States,97477.0,West
+Apopka,Florida,United States,32712.0,South
+Reading,Pennsylvania,United States,19601.0,East
+Broomfield,Colorado,United States,80020.0,West
+Springfield,Missouri,United States,65807.0,Central
+Paterson,New Jersey,United States,7501.0,East
+Oklahoma City,Oklahoma,United States,73120.0,Central
+Chesapeake,Virginia,United States,23320.0,South
+Lubbock,Texas,United States,79424.0,Central
+Columbia,Missouri,United States,65203.0,Central
+Johnson City,Tennessee,United States,37604.0,South
+Auburn,Alabama,United States,36830.0,South
+San Bernardino,California,United States,92404.0,West
+Leominster,Massachusetts,United States,1453.0,East
+Bozeman,Montana,United States,59715.0,West
+Peoria,Arizona,United States,85345.0,West
+Lakewood,Ohio,United States,44107.0,East
+Perth Amboy,New Jersey,United States,8861.0,East
+Ontario,California,United States,91761.0,West
+Rancho Cucamonga,California,United States,91730.0,West
+Moorhead,Minnesota,United States,56560.0,Central
+Mesquite,Texas,United States,75150.0,Central
+Stockton,California,United States,95207.0,West
+Ormond Beach,Florida,United States,32174.0,South
+Sunnyvale,California,United States,94086.0,West
+Dover,New Hampshire,United States,3820.0,East
+York,Pennsylvania,United States,17403.0,East
+College Station,Texas,United States,77840.0,Central
+Saint Louis,Missouri,United States,63116.0,Central
+Quincy,Massachusetts,United States,2169.0,East
+Manteca,California,United States,95336.0,West
+Kent,Ohio,United States,44240.0,East
+San Angelo,Texas,United States,76903.0,Central
+Salt Lake City,Utah,United States,84106.0,West
+Huntsville,Alabama,United States,35810.0,South
+Knoxville,Tennessee,United States,37918.0,South
+Little Rock,Arkansas,United States,72209.0,South
+Lincoln Park,Michigan,United States,48146.0,Central
+Marion,Ohio,United States,43302.0,East
+Littleton,Colorado,United States,80122.0,West
+Burlington,Vermont,United States,,East
+Bangor,Maine,United States,4401.0,East
+Southaven,Mississippi,United States,38671.0,South
+New Castle,Indiana,United States,47362.0,Central
+Midland,Michigan,United States,48640.0,Central
+Sioux Falls,South Dakota,United States,57103.0,Central
+Fort Collins,Colorado,United States,80525.0,West
+Lafayette,Indiana,United States,47905.0,Central
+Clarksville,Tennessee,United States,37042.0,South
+Sacramento,California,United States,95823.0,West
+Thousand Oaks,California,United States,91360.0,West
+Malden,Massachusetts,United States,2148.0,East
+Holyoke,Massachusetts,United States,1040.0,East
+Albuquerque,New Mexico,United States,87105.0,West
+Sparks,Nevada,United States,89431.0,West
+Coachella,California,United States,92236.0,West
+Elmhurst,Illinois,United States,60126.0,Central
+Passaic,New Jersey,United States,7055.0,East
+North Charleston,South Carolina,United States,29406.0,South
+Newport News,Virginia,United States,23602.0,South
+Jamestown,New York,United States,14701.0,East
+Mishawaka,Indiana,United States,46544.0,Central
+Bowling Green,Ohio,United States,43402.0,East
+La Quinta,California,United States,92253.0,West
+Tallahassee,Florida,United States,32303.0,South
+Nashville,Tennessee,United States,37211.0,South
+Bellingham,Washington,United States,98226.0,West
+Woodstock,Illinois,United States,60098.0,Central
+Haltom City,Texas,United States,76117.0,Central
+Wheeling,Illinois,United States,60090.0,Central
+Summerville,South Carolina,United States,29483.0,South
+Hot Springs,Arkansas,United States,71901.0,South
+Englewood,Colorado,United States,80112.0,West
+Lancaster,Ohio,United States,43130.0,East
+Las Cruces,New Mexico,United States,88001.0,West
+Hoover,Alabama,United States,35244.0,South
+Frisco,Texas,United States,75034.0,Central
+Vacaville,California,United States,95687.0,West
+Murray,Utah,United States,84107.0,West
+Waukesha,Wisconsin,United States,53186.0,Central
+Bakersfield,California,United States,93309.0,West
+Pompano Beach,Florida,United States,33068.0,South
+Troy,Ohio,United States,45373.0,East
+Corpus Christi,Texas,United States,78415.0,Central
+Redondo Beach,California,United States,90278.0,West
+Orlando,Florida,United States,32839.0,South
+Orange,New Jersey,United States,7050.0,East
+Lake Charles,Louisiana,United States,70601.0,South
+Highland Park,Illinois,United States,60035.0,Central
+Hempstead,New York,United States,11550.0,East
+Noblesville,Indiana,United States,46060.0,Central
+Apple Valley,Minnesota,United States,55124.0,Central
+Mount Pleasant,South Carolina,United States,29464.0,South
+Sterling Heights,Michigan,United States,48310.0,Central
+Eau Claire,Wisconsin,United States,54703.0,Central
+Pharr,Texas,United States,78577.0,Central
+Billings,Montana,United States,59102.0,West
+Gresham,Oregon,United States,97030.0,West
+Chattanooga,Tennessee,United States,37421.0,South
+Meridian,Idaho,United States,83642.0,West
+Apple Valley,California,United States,92307.0,West
+Bolingbrook,Illinois,United States,60440.0,Central
+Maple Grove,Minnesota,United States,55369.0,Central
+Woodland,California,United States,95695.0,West
+Missouri City,Texas,United States,77489.0,Central
+Pearland,Texas,United States,77581.0,Central
+San Mateo,California,United States,94403.0,West
+Grand Rapids,Michigan,United States,49505.0,Central
+Visalia,California,United States,93277.0,West
+Overland Park,Kansas,United States,66212.0,Central
+Temecula,California,United States,92592.0,West
+Yucaipa,California,United States,92399.0,West
+Revere,Massachusetts,United States,2151.0,East
+Conroe,Texas,United States,77301.0,Central
+Tinley Park,Illinois,United States,60477.0,Central
+Dubuque,Iowa,United States,52001.0,Central
+Dearborn Heights,Michigan,United States,48127.0,Central
+Santa Fe,New Mexico,United States,87505.0,West
+Hickory,North Carolina,United States,28601.0,South
+Carol Stream,Illinois,United States,60188.0,Central
+Saint Cloud,Minnesota,United States,56301.0,Central
+North Miami,Florida,United States,33161.0,South
+Lawrence,Indiana,United States,46226.0,Central
+Plantation,Florida,United States,33317.0,South
+Port Saint Lucie,Florida,United States,34952.0,South
+Rock Hill,South Carolina,United States,29730.0,South
+Odessa,Texas,United States,79762.0,Central
+West Allis,Wisconsin,United States,53214.0,Central
+Chula Vista,California,United States,91911.0,West
+Manhattan,Kansas,United States,66502.0,Central
+Altoona,Pennsylvania,United States,16602.0,East
+Thornton,Colorado,United States,80229.0,West
+Champaign,Illinois,United States,61821.0,Central
+Bloomington,Indiana,United States,47401.0,Central
+Texarkana,Arkansas,United States,71854.0,South
+Edinburg,Texas,United States,78539.0,Central
+Baytown,Texas,United States,77520.0,Central
+Greenwood,Indiana,United States,46142.0,Central
+Lakewood,California,United States,90712.0,West
+Woonsocket,Rhode Island,United States,2895.0,East
+Superior,Wisconsin,United States,54880.0,Central
+Bedford,Texas,United States,76021.0,Central
+Covington,Washington,United States,98042.0,West
+Broken Arrow,Oklahoma,United States,74012.0,Central
+Miramar,Florida,United States,33023.0,South
+Hollywood,Florida,United States,33021.0,South
+Deer Park,Texas,United States,77536.0,Central
+Wichita,Kansas,United States,67212.0,Central
+Mcallen,Texas,United States,78501.0,Central
+Iowa City,Iowa,United States,52240.0,Central
+Boise,Idaho,United States,83704.0,West
+Cranston,Rhode Island,United States,2920.0,East
+Freeport,Illinois,United States,61032.0,Central
+Port Arthur,Texas,United States,77642.0,Central
+Citrus Heights,California,United States,95610.0,West
+The Colony,Texas,United States,75056.0,Central
+Redmond,Washington,United States,98052.0,West
+Daytona Beach,Florida,United States,32114.0,South
+Bullhead City,Arizona,United States,86442.0,West
+Portage,Indiana,United States,46368.0,Central
+Fargo,North Dakota,United States,58103.0,Central
+Elkhart,Indiana,United States,46514.0,Central
+San Gabriel,California,United States,91776.0,West
+Margate,Florida,United States,33063.0,South
+Sandy Springs,Georgia,United States,30328.0,South
+Mentor,Ohio,United States,44060.0,East
+Lawton,Oklahoma,United States,73505.0,Central
+Hampton,Virginia,United States,23666.0,South
+Rome,New York,United States,13440.0,East
+La Crosse,Wisconsin,United States,54601.0,Central
+Lewiston,Idaho,United States,83501.0,West
+Hattiesburg,Mississippi,United States,39401.0,South
+Danville,California,United States,94526.0,West
+Mount Pleasant,Michigan,United States,48858.0,Central
+Logan,Utah,United States,84321.0,West
+Waterbury,Connecticut,United States,6708.0,East
+Athens,Georgia,United States,30605.0,South
+Lewiston,Maine,United States,4240.0,East
+Danville,Illinois,United States,61832.0,Central
+Avondale,Arizona,United States,85323.0,West
+Marietta,Georgia,United States,30062.0,South
+Yuma,Arizona,United States,85364.0,West
+Wausau,Wisconsin,United States,54401.0,Central
+Pasco,Washington,United States,99301.0,West
+Oak Park,Illinois,United States,60302.0,Central
+Pensacola,Florida,United States,32503.0,South
+League City,Texas,United States,77573.0,Central
+Gaithersburg,Maryland,United States,20877.0,East
+Lehi,Utah,United States,84043.0,West
+Tuscaloosa,Alabama,United States,35401.0,South
+Moreno Valley,California,United States,92553.0,West
+Georgetown,Kentucky,United States,40324.0,South
+Loveland,Colorado,United States,80538.0,West
+Chandler,Arizona,United States,85224.0,West
+Helena,Montana,United States,59601.0,West
+Kirkwood,Missouri,United States,63122.0,Central
+Waco,Texas,United States,76706.0,Central
+Roseville,Michigan,United States,48066.0,Central
+Frankfort,Illinois,United States,60423.0,Central
+Bethlehem,Pennsylvania,United States,18018.0,East
+Roseville,Minnesota,United States,55113.0,Central
+Grand Island,Nebraska,United States,68801.0,Central
+Woodbury,Minnesota,United States,55125.0,Central
+Oak Park,Michigan,United States,48237.0,Central
+Rogers,Arkansas,United States,72756.0,South
+Clovis,New Mexico,United States,88101.0,West
+Jupiter,Florida,United States,33458.0,South
+Santa Barbara,California,United States,93101.0,West
+Cedar Hill,Texas,United States,75104.0,Central
+Norfolk,Nebraska,United States,68701.0,Central
+Draper,Utah,United States,84020.0,West
+Ann Arbor,Michigan,United States,48104.0,Central
+La Mesa,California,United States,91941.0,West
+Pocatello,Idaho,United States,83201.0,West
+Holland,Michigan,United States,49423.0,Central
+Milford,Connecticut,United States,6460.0,East
+Buffalo Grove,Illinois,United States,60089.0,Central
+Lake Forest,California,United States,92630.0,West
+Redding,California,United States,96003.0,West
+Chico,California,United States,95928.0,West
+Utica,New York,United States,13501.0,East
+Conway,Arkansas,United States,72032.0,South
+Cheyenne,Wyoming,United States,82001.0,West
+Owensboro,Kentucky,United States,42301.0,South
+Caldwell,Idaho,United States,83605.0,West
+Kenner,Louisiana,United States,70065.0,South
+Nashua,New Hampshire,United States,3060.0,East
+Bartlett,Tennessee,United States,38134.0,South
+Redwood City,California,United States,94061.0,West
+Lebanon,Tennessee,United States,37087.0,South
+Santa Maria,California,United States,93454.0,West
+Des Plaines,Illinois,United States,60016.0,Central
+Longview,Washington,United States,98632.0,West
+Hendersonville,Tennessee,United States,37075.0,South
+Waterloo,Iowa,United States,50701.0,Central
+Cambridge,Massachusetts,United States,2138.0,East
+Palatine,Illinois,United States,60067.0,Central
+Beverly,Massachusetts,United States,1915.0,East
+Eugene,Oregon,United States,97405.0,West
+Oxnard,California,United States,93030.0,West
+Renton,Washington,United States,98059.0,West
+Glenview,Illinois,United States,60025.0,Central
+Delray Beach,Florida,United States,33445.0,South
+Commerce City,Colorado,United States,80022.0,West
+Texas City,Texas,United States,77590.0,Central
+Wilson,North Carolina,United States,27893.0,South
+Rio Rancho,New Mexico,United States,87124.0,West
+Goldsboro,North Carolina,United States,27534.0,South
+Everett,Washington,United States,98208.0,West
+Montebello,California,United States,90640.0,West
+El Cajon,California,United States,92020.0,West
+Beaumont,Texas,United States,77705.0,Central
+West Palm Beach,Florida,United States,33407.0,South
+Abilene,Texas,United States,79605.0,Central
+Normal,Illinois,United States,61761.0,Central
+Saint Charles,Missouri,United States,63301.0,Central
+Saint Charles,Illinois,United States,60174.0,Central
+Camarillo,California,United States,93010.0,West
+Hillsboro,Oregon,United States,97123.0,West
+Burbank,California,United States,91505.0,West
+Modesto,California,United States,95351.0,West
+Garden City,Kansas,United States,67846.0,Central
+Atlantic City,New Jersey,United States,8401.0,East
+Longmont,Colorado,United States,80501.0,West
+Davis,California,United States,95616.0,West
+Wheeling,West Virginia,United States,26003.0,East
+Morgan Hill,California,United States,95037.0,West
+Clifton,New Jersey,United States,7011.0,East
+Sheboygan,Wisconsin,United States,53081.0,Central
+East Point,Georgia,United States,30344.0,South
+Rapid City,South Dakota,United States,57701.0,Central
+Andover,Massachusetts,United States,1810.0,East
+Kissimmee,Florida,United States,34741.0,South
+Shelton,Connecticut,United States,6484.0,East
+Danbury,Connecticut,United States,6810.0,East
+Marion,Iowa,United States,52302.0,Central
+Sanford,Florida,United States,32771.0,South
+San Marcos,Texas,United States,78666.0,Central
+Greeley,Colorado,United States,80634.0,West
+Mansfield,Texas,United States,76063.0,Central
+Elyria,Ohio,United States,44035.0,East
+Twin Falls,Idaho,United States,83301.0,West
+Coral Gables,Florida,United States,33134.0,South
+Romeoville,Illinois,United States,60441.0,Central
+Marlborough,Massachusetts,United States,1752.0,East
+Laurel,Maryland,United States,20707.0,East
+Bryan,Texas,United States,77803.0,Central
+Pine Bluff,Arkansas,United States,71603.0,South
+Aberdeen,South Dakota,United States,57401.0,Central
+Hagerstown,Maryland,United States,21740.0,East
+East Orange,New Jersey,United States,7017.0,East
+Arlington Heights,Illinois,United States,60004.0,Central
+Oswego,Illinois,United States,60543.0,Central
+Coon Rapids,Minnesota,United States,55433.0,Central
+San Clemente,California,United States,92672.0,West
+Dublin,California,United States,94568.0,West
+San Luis Obispo,California,United States,93405.0,West
+Springdale,Arkansas,United States,72762.0,South
+Lodi,California,United States,95240.0,West
+La Porte,Texas,United States,77571.0,Central
+Mason,Ohio,United States,45040.0,East
+Woodstock,Georgia,United States,30188.0,South
